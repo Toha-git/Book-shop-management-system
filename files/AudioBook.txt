@@ -1,0 +1,7 @@
+B001;Pride and Prejudice;Jane Austen;3rd;432;English;100.0;5.0;10.2;Classic
+B002;The Alchemist;Paulo Coelho;25th Anniversary;208;English;120.0;8.0;6.3;Philosophical
+B003;Diary;George Orwell;1st;328;English;150.0;6.0;8.2;Dystopian
+B004;Wings of Fire;A.P.J. Abdul Kalam;6th;356;English;900.0;4.0;10.3;Autobiography
+B005;The Diary of a Young Girl;Anne Frank;Revised;283;English;800.0;7.0;7.4;Diary
+B006;Sapiens: A Brief History of Humankind;Yuval Noah Harari;2nd;498;English;200.0;3.0;14.2;History
+B007;A Brief History of Time;Stephen Hawking;Updated and Expanded;212;English;180.0;9.0;9.3;Science
